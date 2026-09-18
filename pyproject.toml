@@ -1,0 +1,19 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "text-analyzer"
+version = "0.1.0"
+description = "A text analysis CLI with word count, readability, and statistics."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "Master-626", email = "127664615+Master-626@users.noreply.github.com" }]
+dependencies = ["click>=8.0.0", "rich>=13.0.0"]
+
+[project.scripts]
+textan = "text_analyzer.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Master-626/text-analyzer"
